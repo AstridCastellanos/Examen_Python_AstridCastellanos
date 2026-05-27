@@ -1,0 +1,72 @@
+[
+    {
+        "id_account": 1,
+        "account": 1,
+        "password": "123",
+        "balance": 44750.0,
+        "id_user": 1
+    },
+    {
+        "id_account": 2,
+        "account": 2,
+        "password": "123",
+        "balance": 500000.0,
+        "id_user": 2
+    },
+    {
+        "id_account": 3,
+        "account": 3,
+        "password": "123",
+        "balance": 1000,
+        "id_user": 3
+    },
+    {
+        "id_account": 4,
+        "account": 4,
+        "password": "345",
+        "balance": 0,
+        "id_user": 4
+    },
+    {
+        "id_account": 5,
+        "account": 5,
+        "password": "re",
+        "balance": 500,
+        "id_user": 5
+    },
+    {
+        "id_account": 6,
+        "account": 6,
+        "password": "juan",
+        "balance": 80,
+        "id_user": 6
+    },
+    {
+        "id_account": 7,
+        "account": 7,
+        "password": "e",
+        "balance": 0,
+        "id_user": 7
+    },
+    {
+        "id_account": 8,
+        "account": 8,
+        "password": "s",
+        "balance": 0,
+        "id_user": 8
+    },
+    {
+        "id_account": 9,
+        "account": 9,
+        "password": "e",
+        "balance": 0,
+        "id_user": 9
+    },
+    {
+        "id_account": 10,
+        "account": 10,
+        "password": "123",
+        "balance": 0,
+        "id_user": 10
+    }
+]
